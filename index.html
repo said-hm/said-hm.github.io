@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Said Hmiddouch | Astrophysicist</title>
+<meta name="description" content="Said Hmiddouch studies dust, gas and the evolution of comets with the TRAPPIST telescopes. Research, publications and academic CV.">
+<meta property="og:image" content="https://said-hm.github.io/sky.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='10' cy='22' r='8' fill='%23239eb2'/%3E%3Cpath d='M4 17L31 1 16 28Z' fill='%23239eb2'/%3E%3C/svg%3E">
+<link rel="preload" href="sky.jpg" as="image">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:#101f36;font:17px/1.7 'Helvetica Neue',Arial,sans-serif;background:#fafbf9}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:3px solid #ee9f49;outline-offset:5px}
+.wrap{width:min(86%,1160px);margin:auto}
+header,footer{color:white;background:#09172c}
+header{background:linear-gradient(90deg,rgba(4,15,34,.91),rgba(4,15,34,.59) 42%,rgba(4,15,34,.03) 85%),linear-gradient(#07152b55,transparent 58%,#04132677),url(sky.jpg) center 62%/cover}
+nav,.links,.brand,.actions,.bottom,.row,.heading{display:flex;align-items:center}
+nav,.bottom,.heading{justify-content:space-between}
+nav{height:94px;border-bottom:1px solid #ffffff38;font-size:15px;position:relative}
+.brand{font-size:20px;letter-spacing:-.7px;font-weight:600;gap:12px}
+.brand svg{width:43px;height:46px;color:#99e5ee}
+.links{gap:clamp(22px,3vw,45px)}
+.links a:hover,.actions a:hover,footer a:hover{color:#a7eff4}
+.contact,.primary{border:1px solid #ffffff80;border-radius:40px;padding:9px 22px}
+.intro{min-height:clamp(485px,64vh,710px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:80px 0 100px}
+.kicker{font:600 12px/1.6 'Helvetica Neue',Arial,sans-serif;letter-spacing:2.6px;text-transform:uppercase;display:flex;align-items:center;gap:14px;color:#176c78}
+.kicker:before{content:'';width:36px;height:1px;background:currentColor}
+header .kicker,footer .kicker{color:#a2e8ef}
+h1,h2,h3{font-family:Georgia,'Times New Roman',serif;font-weight:400;line-height:1.08;letter-spacing:-.045em;margin:0}
+h1{font-size:clamp(66px,7.6vw,110px);margin:18px 0}
+.intro p{font-size:clamp(19px,1.56vw,23px);line-height:1.55;max-width:535px;color:#edf2fa;margin:0;text-wrap:pretty}
+.actions{gap:32px;margin-top:35px;font-size:15px;font-weight:500}
+.primary{padding:12px 24px;color:#0c2138;background:#acf0f2;border-color:transparent}
+.actions .primary:hover{color:#071930;background:white}
+span.arrow{margin-left:11px;font-size:1.12em}
+section,footer{padding:clamp(72px,8vw,118px) 0}
+h2{font-size:clamp(43px,4.7vw,68px);margin:14px 0 28px}
+.about{display:grid;grid-template-columns:36% 1fr;gap:10%;align-items:center}
+figure{margin:0;position:relative}
+figure img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:5px}
+figure:before{content:'';position:absolute;inset:18px 18px -18px -18px;border:1px solid #7bb4bb;z-index:-1}
+p{color:#425369;margin:0 0 18px;text-wrap:pretty}
+.link{display:inline-block;font-size:15px;color:#116a77;font-weight:600;border-bottom:1px solid #8bbdc4;padding-bottom:4px}
+.link:hover,.row:hover h3{color:#118692}
+.research{background:#e8f1f2}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:5%;margin-top:52px}
+article{border-top:1px solid #a9c5cc;padding-top:30px}
+article svg{width:56px;height:56px;stroke:#156472;fill:none;stroke-width:1.35}
+h3{font-size:clamp(26px,2.25vw,34px);letter-spacing:-.03em;line-height:1.22}
+article h3{margin:16px 0}
+article p{font-size:16px}
+.heading{margin-bottom:20px;gap:16px;flex-wrap:wrap}
+.row{border-top:1px solid #ced8df;gap:5%;padding:32px 0}
+.row:last-child{border-bottom:1px solid #ced8df}
+.row>div{flex:1}
+small{font-size:14px;display:block;color:#54657b;margin-top:8px}
+time{font-size:15px;color:#176c78;width:95px;font-weight:500}
+.out{font-size:25px;color:#176c78}
+#cv{border-top:1px solid #ced8df;display:grid;grid-template-columns:32% auto;gap:6%}
+#cv .row{padding:23px 0;align-items:baseline}
+#cv h3{font-size:25px}
+button{cursor:pointer;background:none;border:0;padding:0;font:inherit}
+footer{padding-bottom:36px}
+footer p{color:#c3d1df}
+.email{font:400 clamp(24px,4vw,54px) Georgia,serif;letter-spacing:-.035em}
+.bottom{border-top:1px solid #ffffff38;margin-top:76px;padding-top:25px;font-size:14px;gap:18px;flex-wrap:wrap}
+.bottom a:first-of-type{margin-left:auto}
+#menu{display:none;color:white}
+@media(max-width:850px){
+#menu{display:block;font-size:16px}
+nav{height:76px}
+.links{display:none;position:absolute;top:100%;width:100%;padding:22px;background:#0b1c33;border-radius:5px}
+.links.open{display:flex;flex-direction:column;align-items:stretch;gap:16px}
+.contact{padding:0;border:none}
+.about,#cv,.grid{display:block}
+figure{max-width:340px;margin:0 auto 62px}
+figure img{aspect-ratio:1/1;object-position:center 33%}
+article{margin-top:32px}
+#cv .link{margin-bottom:35px}
+.intro p{max-width:440px}
+header{background-position:66% center}
+}
+@media(max-width:600px){
+body{font-size:16px}
+.wrap{width:88%}
+h1{font-size:clamp(48px,12.6vw,70px)}
+.intro{min-height:550px;padding:70px 0 115px}
+.intro p{font-size:18px}
+.actions{gap:18px;font-size:14px;flex-wrap:wrap}
+.primary{padding:11px 16px}
+span.arrow{margin-left:4px}
+.row{display:block;position:relative;padding-right:25px}
+time{display:block;width:auto;margin-bottom:12px}
+.out{position:absolute;right:0;top:22px}
+.heading{display:block;margin-bottom:33px}
+.bottom a:first-of-type{margin:0}
+.bottom span{width:100%}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{
+nav,.actions,figure,.link,.bottom,.out,.research,header .kicker,footer h2,footer p,footer .kicker{display:none!important}
+header,footer,section,body{background:white!important;color:black!important;font-size:11pt}
+.intro,section,footer{min-height:0;padding:10px 0}
+.intro p{display:none}
+h1{font-size:31pt}h2{font-size:20pt;margin:6px 0}
+.row h3,#cv h3,.email{font-size:14pt}
+.row,#cv .row{padding:8px 0;break-inside:avoid}
+.about,#cv{display:block}.wrap{width:100%}#cv{break-before:page}
+}
+</style>
+</head>
+<body>
+<header id="top"><div class="wrap">
+<nav aria-label="Main">
+<a class="brand" href="#top"><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 30Q17 16 45 4Q22 21 17 39M9 29L33 13"/><circle cx="11" cy="35" r="8" fill="#0c1e39"/><circle cx="11" cy="35" r="4" fill="white" stroke="none"/><path d="M33 25Q33 33 25 33Q33 33 33 41Q33 33 41 33Q33 33 33 25" fill="currentColor"/></svg>Said Hmiddouch</a>
+<button id="menu" aria-expanded="false" aria-controls="links">Menu ☰</button>
+<div class="links" id="links"><a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#cv">CV</a><a class="contact" href="#contact">Contact ↗</a></div>
+</nav>
+<div class="intro">
+<div class="kicker">Astrophysicist</div>
+<h1>Said Hmiddouch</h1>
+<p>I study the gas and dust released by comets to understand how they change with each journey around the Sun.</p>
+<div class="actions"><a class="primary" href="#research">Explore my research <span class="arrow">↓</span></a><a href="#cv">View CV <span class="arrow">↘</span></a></div>
+</div></div></header>
+<main>
+<section class="wrap about" id="about">
+<figure><img src="said.jpg" alt="Said Hmiddouch in front of a telescope dome" width="1280" style="height:auto"></figure>
+<div><div class="kicker">About me</div><h2>Hi, I’m Said.</h2>
+<p>My first encounter with comet research was at Oukaimeden Observatory in Morocco, where I learned to observe with TRAPPIST-North. I later returned to the same observatory to guide master’s students through their own nights at the telescope.</p>
+<p>In October 2026, I completed my PhD in astrophysics at the University of Liège in Belgium, supervised by Prof. Emmanuel Jehin. I followed long-period comets over months and years, tracking how their brightness and composition changed as they approached the Sun and moved away again.</p>
+<p id="appointment">In February 2027, I plan to join Las Cumbres Observatory in Goleta, California, as a postdoctoral fellow in Solar System science.</p>
+<a class="link" href="#contact">Get in touch <span class="arrow">↘</span></a></div>
+</section>
+<section class="research" id="research"><div class="wrap"><div class="kicker">Research</div><h2>How comets evolve</h2>
+<div class="grid">
+<article><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="17" cy="37" r="8"/><path d="M11 31Q25 16 52 5Q33 20 24 41M19 27L37 15M28 29L49 14M29 36L40 25"/><circle cx="7" cy="17" r="1"/><circle cx="41" cy="40" r="1"/></svg>
+<h3>Gas and dust</h3><p>When a comet brightens, how much of that change comes from dust? I combine TRAPPIST images with spectra from facilities including ESO’s Very Large Telescope to measure dust activity (Afρ) and the production rates of gases such as CN and C₂.</p></article>
+<article><svg viewBox="0 0 56 56" aria-hidden="true"><ellipse cx="28" cy="28" rx="29" ry="13" transform="rotate(-38 28 28)"/><circle cx="15" cy="38" r="5"/><circle cx="36" cy="9" r="3" fill="#e8f1f2"/><path d="M27 13L16 20"/></svg>
+<h3>Orbital history</h3><p>Does a comet behave differently on its first passage through the inner Solar System? I compare dynamically new and returning comets at similar distances from the Sun, both before and after closest approach.</p></article>
+<article><svg viewBox="0 0 56 56" aria-hidden="true"><path d="M5 48H51M9 48V29A19 19 0 0 1 47 29V48M9 29H47M27 10Q16 17 18 29M34 11Q24 19 26 29M14 37H22V48M31 36H42V40H31Z"/></svg>
+<h3>Robotic observing</h3><p>With the TRAPPIST telescopes in Morocco and Chile, I schedule observations, calibrate images and use Python to build light curves. These long records can help assess potential targets for ESA’s Comet Interceptor mission.</p></article>
+</div></div></section>
+<section class="wrap" id="publications"><div class="kicker">Publications</div>
+<div class="heading"><h2>Selected papers</h2><a class="link" href="https://orbi.uliege.be/profile?uid=p249690">University publication record ↗</a></div>
+<a class="row" href="https://doi.org/10.1051/0004-6361/202555864"><time>2025</time><div><h3>Variations in the volatile-driven activity of comet C/2017 K2 (PanSTARRS) revealed by long-term multiwavelength observations</h3><small>S. Hmiddouch et al. · Astronomy &amp; Astrophysics, 701, A61</small></div><span class="out">↗</span></a>
+<a class="row" href="https://doi.org/10.1093/mnrasl/slaf095"><time>2025</time><div><h3>Snapshot of a new interstellar comet: 3I/ATLAS has a red and featureless spectrum</h3><small>C. Opitom et al. · MNRAS Letters, 544</small></div><span class="out">↗</span></a>
+<a class="row" href="https://orbi.uliege.be/handle/2268/336526"><time>2025</time><div><h3>Long-term monitoring of a dynamically new comet C/2020 V2 (ZTF)</h3><small>G. Ahuja et al. · MNRAS, 543</small></div><span class="out">↗</span></a>
+</section>
+<section class="wrap" id="cv"><div><div class="kicker">Curriculum vitae</div><h2>Academic CV</h2><button class="link" onclick="window.print()">Print or save short CV ↓</button></div>
+<div>
+<div class="row"><time>Feb 2027</time><div><h3>Postdoctoral Fellow in Solar System Science</h3><small>Las Cumbres Observatory · Goleta, USA · Planned start</small></div></div>
+<div class="row"><time>2026</time><div><h3>PhD in Astrophysics</h3><small>University of Liège · Belgium<br>Monitoring the Activity and Composition of Long Period Comets with TRAPPIST Telescopes</small></div></div>
+<div class="row"><time>2026</time><div><h3>Observatory fieldwork</h3><small>Scientific and maintenance mission · SPECULOOS and TRAPPIST-South, Chile</small></div></div>
+<div class="row"><time>2024–2025</time><div><h3>Research visits</h3><small>Auburn University, USA (2025) · Physical Research Laboratory, India (2024)</small></div></div>
+<div class="row"><time>2023–2025</time><div><h3>Observing internship supervision</h3><small>Master’s student internships · Oukaimeden Observatory, Morocco</small></div></div>
+<div class="row"><time>2022</time><div><h3>MSc, Astronomy and Astrophysics specialization</h3><small>Faculty of Sciences Semlalia, Marrakech · Thesis on HST/WFC3 observations of WASP-43b with CEA, Paris-Saclay</small></div></div>
+</div></section>
+</main>
+<footer id="contact"><div class="wrap"><div class="kicker">Contact</div><h2>Get in touch</h2><p>For research collaborations, observing campaigns or questions about my work, email me at</p>
+<a class="email" href="mailto:shmiddouch@uliege.be">shmiddouch@uliege.be ↗</a>
+<div class="bottom"><span>© Said Hmiddouch</span><a href="https://github.com/said-hm">GitHub ↗</a><a href="#top">Back to top ↑</a></div></div></footer>
+<script>
+const toggle=document.querySelector('#menu'),links=document.querySelector('#links');
+function menu(open){
+links.classList.toggle('open',open);
+toggle.setAttribute('aria-expanded',String(open));
+toggle.textContent=open?'Close ×':'Menu ☰';
+}
+toggle.onclick=()=>menu(!links.classList.contains('open'));
+links.onclick=()=>menu(false);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&links.classList.contains('open')){menu(false);toggle.focus()}});
+</script>
+</body></html>
