@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Said Hmiddouch | Astrophysicist</title>
-<meta name="description" content="Said Hmiddouch studies dust, gas and the evolution of comets with the TRAPPIST telescopes. Research, publications and academic CV.">
+<meta name="description" content="Said Hmiddouch studies dust, gas and the evolution of comets with LCO and TRAPPIST data. Research, publications and academic CV.">
 <meta property="og:image" content="https://said-hm.github.io/sky.jpg">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='10' cy='22' r='8' fill='%23239eb2'/%3E%3Cpath d='M4 17L31 1 16 28Z' fill='%23239eb2'/%3E%3C/svg%3E">
 <link rel="preload" href="sky.jpg" as="image">
@@ -46,7 +46,17 @@ p{color:#425369;margin:0 0 18px;text-wrap:pretty}
 .link{display:inline-block;font-size:15px;color:#116a77;font-weight:600;border-bottom:1px solid #8bbdc4;padding-bottom:4px}
 .link:hover,.row:hover h3{color:#118692}
 .research{background:#e8f1f2}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:5%;margin-top:52px}
+.research-body{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:7%;align-items:center;margin-top:46px}
+.grid{display:grid;gap:14px}
+.research .grid article{display:grid;grid-template-columns:56px minmax(0,1fr);column-gap:22px;padding-top:24px}
+.research .grid article svg{grid-row:1 / 3}
+.research .grid article h3{margin:0 0 12px}
+.research .grid article p{margin-bottom:10px}
+.research-photo{margin:0;align-self:center;max-width:440px;justify-self:end}
+.research-photo:before{display:none}
+.research-photo img{width:100%;height:auto;aspect-ratio:3/4;object-fit:contain;display:block;border-radius:5px}
+.pub-links{display:flex;flex-wrap:wrap;gap:12px 26px;align-items:center}
+.pub-extra{margin-top:26px;font-size:15px}
 article{border-top:1px solid #a9c5cc;padding-top:30px}
 article svg{width:56px;height:56px;stroke:#156472;fill:none;stroke-width:1.35}
 h3{font-size:clamp(26px,2.25vw,34px);letter-spacing:-.03em;line-height:1.22}
@@ -75,7 +85,11 @@ nav{height:76px}
 .links{display:none;position:absolute;top:100%;width:100%;padding:22px;background:#0b1c33;border-radius:5px}
 .links.open{display:flex;flex-direction:column;align-items:stretch;gap:16px}
 .contact{padding:0;border:none}
-.about,#cv,.grid{display:block}
+.about,#cv,.grid,.research-body{display:block}
+.research-photo{margin:34px auto 0;max-width:min(100%,440px)}
+.research-photo img{aspect-ratio:3/4;height:auto}
+.research .grid article{column-gap:14px}
+.pub-links{margin-bottom:8px}
 figure{max-width:340px;margin:0 auto 62px}
 figure img{aspect-ratio:1/1;object-position:center 33%}
 article{margin-top:32px}
@@ -108,7 +122,7 @@ header,footer,section,body{background:white!important;color:black!important;font
 h1{font-size:31pt}h2{font-size:20pt;margin:6px 0}
 .row h3,#cv h3,.email{font-size:14pt}
 .row,#cv .row{padding:8px 0;break-inside:avoid}
-.about,#cv{display:block}.wrap{width:100%}#cv{break-before:page}
+.about,#cv{display:block}.wrap{width:100%}#cv{break-before:page}.pub-extra{display:none}
 }
 </style>
 </head>
@@ -131,27 +145,32 @@ h1{font-size:31pt}h2{font-size:20pt;margin:6px 0}
 <div><div class="kicker">About me</div><h2>Hi, I’m Said.</h2>
 <p>My first encounter with comet research was at Oukaimeden Observatory in Morocco, where I learned to observe with TRAPPIST-North. I later returned to the same observatory to guide master’s students through their own nights at the telescope.</p>
 <p>In October 2026, I completed my PhD in astrophysics at the University of Liège in Belgium, supervised by Prof. Emmanuel Jehin. I followed long-period comets over months and years, tracking how their brightness and composition changed as they approached the Sun and moved away again.</p>
-<p id="appointment">In February 2027, I plan to join Las Cumbres Observatory in Goleta, California, as a postdoctoral fellow in Solar System science.</p>
+<p id="appointment">I’m working at Las Cumbres Observatory in Goleta, California, as a postdoctoral fellow in Solar System science.</p>
 <a class="link" href="#contact">Get in touch <span class="arrow">↘</span></a></div>
 </section>
 <section class="research" id="research"><div class="wrap"><div class="kicker">Research</div><h2>How comets evolve</h2>
-<div class="grid">
+<div class="research-body"><div class="grid">
 <article><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="17" cy="37" r="8"/><path d="M11 31Q25 16 52 5Q33 20 24 41M19 27L37 15M28 29L49 14M29 36L40 25"/><circle cx="7" cy="17" r="1"/><circle cx="41" cy="40" r="1"/></svg>
-<h3>Gas and dust</h3><p>When a comet brightens, how much of that change comes from dust? I combine TRAPPIST images with spectra from facilities including ESO’s Very Large Telescope to measure dust activity (Afρ) and the production rates of gases such as CN and C₂.</p></article>
+<h3>Gas and dust</h3><p>I combine LCO and TRAPPIST data with spectra from facilities including ESO’s Very Large Telescope to measure dust activity (Afρ) and the production rates of gases.</p></article>
 <article><svg viewBox="0 0 56 56" aria-hidden="true"><ellipse cx="28" cy="28" rx="29" ry="13" transform="rotate(-38 28 28)"/><circle cx="15" cy="38" r="5"/><circle cx="36" cy="9" r="3" fill="#e8f1f2"/><path d="M27 13L16 20"/></svg>
 <h3>Orbital history</h3><p>Does a comet behave differently on its first passage through the inner Solar System? I compare dynamically new and returning comets at similar distances from the Sun, both before and after closest approach.</p></article>
 <article><svg viewBox="0 0 56 56" aria-hidden="true"><path d="M5 48H51M9 48V29A19 19 0 0 1 47 29V48M9 29H47M27 10Q16 17 18 29M34 11Q24 19 26 29M14 37H22V48M31 36H42V40H31Z"/></svg>
-<h3>Robotic observing</h3><p>With the TRAPPIST telescopes in Morocco and Chile, I schedule observations, calibrate images and use Python to build light curves. These long records can help assess potential targets for ESA’s Comet Interceptor mission.</p></article>
-</div></div></section>
+<h3>Robotic observing</h3><p>With the LCO and TRAPPIST telescopes, I schedule observations, observe, calibrate, and reduce images to get scientific results. This long-term monitoring of LPCs and DNCs can help assess and select potential targets for ESA’s Comet Interceptor mission.</p></article>
+</div><figure class="research-photo"><img src="observatory-night.jpg" alt="Nighttime observatory photograph with a laser beam extending into the starry sky" width="1200" height="1600" loading="lazy" decoding="async"></figure></div></div></section>
 <section class="wrap" id="publications"><div class="kicker">Publications</div>
-<div class="heading"><h2>Selected papers</h2><a class="link" href="https://orbi.uliege.be/profile?uid=p249690">University publication record ↗</a></div>
-<a class="row" href="https://doi.org/10.1051/0004-6361/202555864"><time>2025</time><div><h3>Variations in the volatile-driven activity of comet C/2017 K2 (PanSTARRS) revealed by long-term multiwavelength observations</h3><small>S. Hmiddouch et al. · Astronomy &amp; Astrophysics, 701, A61</small></div><span class="out">↗</span></a>
-<a class="row" href="https://doi.org/10.1093/mnrasl/slaf095"><time>2025</time><div><h3>Snapshot of a new interstellar comet: 3I/ATLAS has a red and featureless spectrum</h3><small>C. Opitom et al. · MNRAS Letters, 544</small></div><span class="out">↗</span></a>
-<a class="row" href="https://orbi.uliege.be/handle/2268/336526"><time>2025</time><div><h3>Long-term monitoring of a dynamically new comet C/2020 V2 (ZTF)</h3><small>G. Ahuja et al. · MNRAS, 543</small></div><span class="out">↗</span></a>
+<div class="heading"><h2>Peer-reviewed papers</h2><div class="pub-links"><a class="link" href="https://orcid.org/0000-0001-7624-0738">ORCID ↗</a><a class="link" href="https://orbi.uliege.be/profile?uid=p249690">University publication record ↗</a></div></div>
+<a class="row" href="https://doi.org/10.1051/0004-6361/202659282"><time>2026</time><div><h3>Activity and composition of periodic comets 67P/Churyumov-Gerasimenko and 103P/Hartley 2 at two different perihelion passages</h3><small>E. Hemmen et al. · A&amp;A, 710, A172</small></div><span class="out">↗</span></a>
+<a class="row" href="https://doi.org/10.1051/0004-6361/202556202"><time>2026</time><div><h3>Photometric and spectroscopic monitoring of the outbursting Halley-type comet 12P/Pons-Brooks</h3><small>M. Vander Donckt et al. · A&amp;A, 705, A89</small></div><span class="out">↗</span></a>
+<a class="row" href="https://doi.org/10.1093/mnrasl/slaf095"><time>2025</time><div><h3>Snapshot of a new interstellar comet: 3I/ATLAS has a red and featureless spectrum</h3><small>C. Opitom et al. · MNRAS Letters, 544, L31–L36</small></div><span class="out">↗</span></a>
+<a class="row" href="https://orbi.uliege.be/handle/2268/336526"><time>2025</time><div><h3>Long-term monitoring of a dynamically new comet C/2020 V2 (ZTF)</h3><small>G. Ahuja et al. · MNRAS, 543, 1178–1195</small></div><span class="out">↗</span></a>
+<a class="row" href="https://doi.org/10.1051/0004-6361/202555864"><time>2025</time><div><h3>Variations in the volatile-driven activity of comet C/2017 K2 (PanSTARRS) revealed by long-term multiwavelength observations</h3><small>S. Hmiddouch et al. · A&amp;A, 701, A61 · First author</small></div><span class="out">↗</span></a>
+<a class="row" href="https://doi.org/10.1051/0004-6361/202554842"><time>2025</time><div><h3>Ionic emission from and activity evolution in comet C/2020 F3 (NEOWISE): Insights from long-slit spectroscopy and photometry</h3><small>K. Aravind et al. · A&amp;A, 701, A161</small></div><span class="out">↗</span></a>
+<a class="row" href="https://doi.org/10.1051/0004-6361/202244779"><time>2023</time><div><h3>Activity and composition of the hyperactive comet 46P/Wirtanen during its close approach in 2018</h3><small>Y. Moulane et al. · A&amp;A, 670, A159</small></div><span class="out">↗</span></a>
+<p class="pub-extra"><a class="link" href="https://orbi.uliege.be/handle/2268/348948">Doctoral thesis ↗</a> &nbsp;·&nbsp; <a class="link" href="https://orbi.uliege.be/simple-search?filter=author%3A%3Aauthority%3A%3Ap249690%7CHmiddouch+Said">Astronomer’s Telegrams, conference contributions and other records ↗</a></p>
 </section>
 <section class="wrap" id="cv"><div><div class="kicker">Curriculum vitae</div><h2>Academic CV</h2><button class="link" onclick="window.print()">Print or save short CV ↓</button></div>
 <div>
-<div class="row"><time>Feb 2027</time><div><h3>Postdoctoral Fellow in Solar System Science</h3><small>Las Cumbres Observatory · Goleta, USA · Planned start</small></div></div>
+<div class="row"><time>Feb 2027–</time><div><h3>Postdoctoral Fellow in Solar System Science</h3><small>Las Cumbres Observatory · Goleta, USA</small></div></div>
 <div class="row"><time>2026</time><div><h3>PhD in Astrophysics</h3><small>University of Liège · Belgium<br>Monitoring the Activity and Composition of Long Period Comets with TRAPPIST Telescopes</small></div></div>
 <div class="row"><time>2026</time><div><h3>Observatory fieldwork</h3><small>Scientific and maintenance mission · SPECULOOS and TRAPPIST-South, Chile</small></div></div>
 <div class="row"><time>2024–2025</time><div><h3>Research visits</h3><small>Auburn University, USA (2025) · Physical Research Laboratory, India (2024)</small></div></div>
